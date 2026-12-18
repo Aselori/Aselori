@@ -1,6 +1,6 @@
 # Handoff
 
-Updated 2026-12-18. Branch: `redesign-profile` (local, not pushed yet).
+Updated 2026-12-18. Branch: `redesign-profile`, pushed to GitHub on 2026-12-18 (not merged).
 
 ## Objective
 
@@ -26,10 +26,13 @@ replaces the old terminal SVG. How it works and how to change the words: `AGENTS
 
 ## Next
 
-1. Owner's go-ahead to push `redesign-profile`.
-2. Test on github.com: desktop, phone browser, the GitHub mobile app, reduced motion. Also
-   Firefox and Safari if available.
-3. Merge into `main` (its own go-ahead), which puts it on the profile.
+- Checked on github.com (branch page, Chromium through the sandbox proxy, 2026-12-18): desktop
+  1280 px loads `count.webp` at 838 px wide, phone 390 px loads `count-mobile.webp` at 324 px,
+  and with reduced motion each loads its still. GitHub serves the files from
+  `/raw/redesign-profile/...` as `image/webp`.
+- Waiting on the owner: their check on a real phone (browser and the GitHub app), then "merge"
+  to put it on the profile (fast-forward `main` and push it).
+- Not tested: Firefox, Safari.
 
 ## Later
 
