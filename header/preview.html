@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Count, Claude's version</title>
+<style>
+  :root { color-scheme: dark; background: #0d1117; color: #e6edf3; font: 16px/1.5 system-ui, sans-serif; }
+  main { width: min(830px, 100% - 32px); margin: 32px auto; }
+  img { display: block; width: 100%; height: auto; }
+  button { margin-top: 14px; background: #21262d; color: inherit; border: 1px solid #6e7681;
+    border-radius: 6px; padding: 8px 14px; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+  button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="out/loop.webp" width="960" height="600" alt="An empty chair on a cracked checkerboard floor. A count from 1000 down by 7 is scratched into the tiles around it, then the stack is carved into the same tiles.">
+  <button type="button">Replay from the start</button>
+</main>
+<script>
+  const img = document.querySelector('img')
+  document.querySelector('button').onclick = () => { img.src = 'out/loop.webp?' + Date.now() }
+</script>
+</body>
+</html>
