@@ -1,6 +1,6 @@
 # Handoff
 
-Updated 2026-12-18. Branch: `redesign-profile`, pushed to GitHub on 2026-12-18 (not merged).
+Updated 2026-12-18. Branch: `main`. The header is live on the profile since 2026-12-18.
 
 ## Objective
 
@@ -24,15 +24,13 @@ replaces the old terminal SVG. How it works and how to change the words: `AGENTS
 - Local only, ignored: `header/work/` (Blender frames `work/r4`, about 14 GB with old
   experiments, safe to prune except `r4`) and `header/out/`.
 
-## Next
+## Live check
 
-- Checked on github.com (branch page, Chromium through the sandbox proxy, 2026-12-18): desktop
-  1280 px loads `count.webp` at 838 px wide, phone 390 px loads `count-mobile.webp` at 324 px,
-  and with reduced motion each loads its still. GitHub serves the files from
-  `/raw/redesign-profile/...` as `image/webp`.
-- Waiting on the owner: their check on a real phone (browser and the GitHub app), then "merge"
-  to put it on the profile (fast-forward `main` and push it).
+- github.com/Aselori, Chromium through the sandbox proxy, 2026-12-18: desktop 1280 px loads
+  `count.webp` (846 px wide), phone 390 px loads `count-mobile.webp` (308 px), and with reduced
+  motion each loads its still. The owner checked it on a real phone and liked it.
 - Not tested: Firefox, Safari.
+- The remote branch `redesign-profile` is merged and can be deleted.
 
 ## Later
 
